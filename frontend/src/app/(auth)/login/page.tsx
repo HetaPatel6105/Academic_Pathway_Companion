@@ -6,7 +6,7 @@ export default function LoginPage() {
       <h1 className="mb-4 text-center text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50 ">
         Login
       </h1>
-      {/* attatch inputs to variables so it can be checked */}
+      {/* add form action */}
       {/* <form action="/" */}
       <form className="flex flex-col">
         <label htmlFor="username">Username:</label>
